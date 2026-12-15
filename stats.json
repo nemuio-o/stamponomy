@@ -14,18 +14,18 @@
     "context_pct": 100,
     "en_items": 0,
     "en_pct": 0,
-    "has_text_items": 2129002,
-    "has_text_pct": 99.9,
-    "motif_items": 2128414,
-    "motif_pct": 99.9,
+    "has_text_items": 2130474,
+    "has_text_pct": 100,
+    "motif_items": 2130474,
+    "motif_pct": 100,
     "reviewed_pct": 0,
-    "style_items": 2124759,
-    "style_pct": 99.7
+    "style_items": 2130474,
+    "style_pct": 100
   },
   "packages": 64292,
   "records": 2130474,
   "reviewed": 0,
   "schema_version": 1,
   "stickers": 2037945,
-  "updated_at": "2026-12-14"
+  "updated_at": "2026-12-15"
 }
